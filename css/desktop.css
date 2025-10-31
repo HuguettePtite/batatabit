@@ -1,0 +1,43 @@
+@media (min-width: 800px) {
+    .plans-container--slider {
+        justify-content: space-evenly;
+    }
+
+    .grid-tables {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .product-detail-down {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer__content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 2rem;
+        padding-bottom: 1.2rem;
+        width: 90%;
+        max-width: 1110px;
+    }
+
+    .left {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: row;
+    }
+
+    footer .left ul {
+        display: flex;
+        gap: 4rem;
+    }
+
+    footer section {
+        display: flex;
+        justify-content: flex-end;
+    }
+}
+
